@@ -36,4 +36,22 @@ http://qiita.com/f_prg/items/c5a465c79a9980b98495
 https://hexo.io/docs/helpers.html#open-graph
 
 ## 記事にタグを関連づけたい
-https://i.gyazo.com/68d539251311fd7ce7843ab9bf66dae9.png
+`source/_posts`内のmdファイルを開き、tags欄に入れたいタグを書く
+
+例：
+```
+---
+title: "わかばちゃんと学ぶGit使い方入門 評判まとめ"
+category:
+tags:
+- 著書
+- わかばちゃんと学ぶGit使い方入門
+- レビュー
+created_at: 2017-07-06 17:55:28 +0900
+updated_at: 2017-07-06 22:28:14 +0900
+published: true
+number: 324
+---
+```
+
+これでhexo generateすればOK
