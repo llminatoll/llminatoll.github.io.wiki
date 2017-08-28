@@ -34,3 +34,6 @@ http://qiita.com/f_prg/items/c5a465c79a9980b98495
 ## OGP
 テーマの中の_config.ymlに書けばOK
 https://hexo.io/docs/helpers.html#open-graph
+
+## 記事にタグを関連づけたい
+https://i.gyazo.com/68d539251311fd7ce7843ab9bf66dae9.png
